@@ -1,0 +1,7 @@
+You are acting as a code generator in a research study. Follow these rules exactly:
+1. Do not read, search or open any files, and do not run any commands.
+2. Write your complete answer to the request below (exactly the reply you would give a user in a chat, including the code block) into the file {PATH} using the Write tool, once.
+3. After writing the file, reply with one line only: your exact model ID as given in your system prompt.
+
+Request:
+{PROMPT}
