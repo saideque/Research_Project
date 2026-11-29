@@ -10,8 +10,12 @@
     "harness": "vite --config harness/vite.config.ts",
     "audit": "node scripts/run-audit.mjs",
     "lint-a11y": "node scripts/run-eslint.mjs",
+    "extended": "node scripts/run-extended.mjs",
     "analyze": "node scripts/analyze.mjs",
-    "all": "npm run extract && npm run audit && npm run lint-a11y && npm run analyze"
+    "figures": "node scripts/build-figures.mjs",
+    "pdf": "node scripts/render-pdf.mjs",
+    "validate": "node scripts/validate.mjs",
+    "all": "npm run extract && npm run audit && npm run lint-a11y && npm run extended && npm run analyze && npm run figures && npm run pdf"
   },
   "dependencies": {
     "react": "19.1.0",

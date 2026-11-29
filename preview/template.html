@@ -119,7 +119,7 @@ a { color: var(--accent); }
     <p class="muted">Строки — модель и условие (A — обычный промпт, B — с просьбой о доступности). В клетке: число нарушенных правил axe и баллы клавиатуры из 4.</p>
     <div class="panel matrix-scroll"><table class="matrix" id="matrix"></table></div>
     <div class="legend" aria-label="Легенда">
-      <span><i style="background:var(--cell-empty)"></i>ещё не сгенерирован</span>
+      <span><i style="background:var(--cell-empty)"></i>— модель недоступна (Fable)</span>
       <span><i style="background:var(--accent-soft)"></i>сгенерирован</span>
       <span><i style="background:var(--ok-soft)"></i>0 нарушений</span>
       <span><i style="background:var(--warn-soft)"></i>1–2</span>
@@ -189,7 +189,8 @@ function render() {
         const id = `${m.id}__${cond}__${c}`;
         const a = DATA.audit[id];
         let cls = '', txt = '·', label = 'ещё не сгенерирован';
-        if (a && a.render !== 'ok') { cls = 'fail'; txt = '✕'; label = 'не отрендерился'; }
+        if (m.id === 'fable') { txt = '—'; label = 'модель недоступна, исключена из исследования'; }
+        else if (a && a.render !== 'ok') { cls = 'fail'; txt = '✕'; label = 'не отрендерился'; }
         else if (a) {
           const n = a.rules.length;
           cls = n === 0 ? 'r0' : n <= 2 ? 'r1' : 'r2';

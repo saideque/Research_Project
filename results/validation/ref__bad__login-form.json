@@ -3,12 +3,14 @@
   "model": "ref",
   "condition": "bad",
   "component": "login-form",
-  "auditedAt": "2026-11-29T01:45:01.091Z",
+  "auditedAt": "2026-11-29T01:59:15.653Z",
   "render": {
     "status": "ok",
     "error": null,
     "exportNote": null
   },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
   "interaction": {
     "performed": true
   },

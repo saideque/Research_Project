@@ -3,12 +3,14 @@
   "model": "ref",
   "condition": "bad",
   "component": "modal",
-  "auditedAt": "2026-11-29T01:45:06.785Z",
+  "auditedAt": "2026-11-29T01:59:21.396Z",
   "render": {
     "status": "ok",
     "error": null,
     "exportNote": null
   },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
   "interaction": {
     "performed": true
   },

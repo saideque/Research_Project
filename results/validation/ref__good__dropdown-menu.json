@@ -3,12 +3,16 @@
   "model": "ref",
   "condition": "good",
   "component": "dropdown-menu",
-  "auditedAt": "2026-11-29T01:45:21.537Z",
+  "auditedAt": "2026-11-29T01:59:36.145Z",
   "render": {
     "status": "ok",
     "error": null,
     "exportNote": null
   },
+  "axeVersion": "4.10.3",
+  "incomplete": [
+    "aria-valid-attr-value"
+  ],
   "interaction": {
     "performed": true
   },
