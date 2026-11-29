@@ -95,5 +95,12 @@ Automated checks do not replace testing with assistive technology or disabled us
 - All raw responses, extracted code, raw tool outputs and analysis scripts are published in the repository.
 - The paper includes a Declaration of Generative AI use describing that the study design, code, analysis and draft text were produced with Claude and checked by the student.
 
-## Deviations
-_None yet._
+## Deviations and clarifications
+
+All items below were decided **before any component was generated** (29 Nov 2026), while building and validating the test harness.
+
+1. **Harness validation set.** Ten hand-written reference components (`validation/`) were added: six accessible ones (one per component type, following the WAI-ARIA APG) and two deliberately inaccessible ones. They are used only to check that the measurement works and are not part of the study data. Result: all six accessible references score 4/4 on the keyboard checks; both inaccessible references score 0/4 (`results/validation/`).
+2. **Host-page axe rules disabled.** Rules that judge the hosting page rather than the component (`document-title`, `html-has-lang`, `html-lang-valid`, `landmark-one-main`, `page-has-heading-one`, `region`, `bypass`) are disabled for every component, because the harness page is identical for all of them. axe scans the whole document (not only `#root`) so that content rendered through portals is included.
+3. **S1 interaction fallbacks.** Validation showed that an inaccessible component built from clickable `<div>`s could not be opened by the S1 step, so its hidden UI was never scanned. The S1 step therefore falls back to clicking matching visible text or elements with `cursor: pointer` when no button exists. The keyboard checks are unchanged.
+4. **Sensitivity analysis added.** The axe rule `target-size` (WCAG 2.2, SC 2.5.8) flags unstyled native browser controls such as default checkboxes. The primary outcome is reported as pre-registered; an additional analysis excluding `target-size` is reported to show whether conclusions depend on it.
+5. **Named export fallback.** If a file has no default export but exactly one exported function, the harness renders that function and logs it. The generated code is not changed.

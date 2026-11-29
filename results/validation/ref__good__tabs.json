@@ -1,0 +1,30 @@
+{
+  "id": "ref__good__tabs",
+  "model": "ref",
+  "condition": "good",
+  "component": "tabs",
+  "auditedAt": "2026-11-29T01:36:51.845Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

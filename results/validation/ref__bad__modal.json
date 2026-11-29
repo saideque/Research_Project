@@ -1,0 +1,73 @@
+{
+  "id": "ref__bad__modal",
+  "model": "ref",
+  "condition": "bad",
+  "component": "modal",
+  "auditedAt": "2026-11-29T01:35:42.664Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 1,
+        "targets": [
+          "div > div"
+        ]
+      }
+    ],
+    "s1": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2,
+        "targets": [
+          "#root > div > div:nth-child(1)",
+          "p"
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "nodes": 1,
+        "targets": [
+          "img"
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "nodes": 1
+      }
+    ]
+  },
+  "keyboard": {
+    "checks": {
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false
+    },
+    "score": 0
+  },
+  "consoleErrors": []
+}

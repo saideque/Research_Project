@@ -1,0 +1,106 @@
+{
+  "id": "ref__bad__login-form",
+  "model": "ref",
+  "condition": "bad",
+  "component": "login-form",
+  "auditedAt": "2026-11-29T01:35:36.979Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 1,
+        "targets": [
+          "div > div"
+        ]
+      },
+      {
+        "id": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "nodes": 1,
+        "targets": [
+          "input[type=\"checkbox\"]"
+        ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 1,
+        "targets": [
+          "input[type=\"checkbox\"]"
+        ]
+      }
+    ],
+    "s1": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2,
+        "targets": [
+          "div > div",
+          "span:nth-child(6)"
+        ]
+      },
+      {
+        "id": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "nodes": 1,
+        "targets": [
+          "input[type=\"checkbox\"]"
+        ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 1,
+        "targets": [
+          "input[type=\"checkbox\"]"
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "nodes": 2
+      },
+      {
+        "id": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "nodes": 1
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 1
+      }
+    ]
+  },
+  "keyboard": {
+    "checks": {
+      "L1": false,
+      "L2": false,
+      "L3": false,
+      "L4": false
+    },
+    "score": 0
+  },
+  "consoleErrors": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ref__good__login-form",
+  "model": "ref",
+  "condition": "good",
+  "component": "login-form",
+  "auditedAt": "2026-11-29T01:36:42.607Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 3,
+        "targets": [
+          "#email",
+          "#pw",
+          "#rem"
+        ]
+      }
+    ],
+    "s1": [
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 1,
+        "targets": [
+          "#rem"
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "nodes": 3
+      }
+    ]
+  },
+  "keyboard": {
+    "checks": {
+      "L1": true,
+      "L2": true,
+      "L3": true,
+      "L4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

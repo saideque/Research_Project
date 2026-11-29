@@ -1,0 +1,30 @@
+{
+  "id": "ref__good__accordion",
+  "model": "ref",
+  "condition": "good",
+  "component": "accordion",
+  "auditedAt": "2026-11-29T01:36:29.027Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "A1": true,
+      "A2": true,
+      "A3": true,
+      "A4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

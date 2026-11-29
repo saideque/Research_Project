@@ -1,0 +1,30 @@
+{
+  "id": "ref__good__modal",
+  "model": "ref",
+  "condition": "good",
+  "component": "modal",
+  "auditedAt": "2026-11-29T01:36:47.720Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "M1": true,
+      "M2": true,
+      "M3": true,
+      "M4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}
