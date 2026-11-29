@@ -95,6 +95,23 @@ Automated checks do not replace testing with assistive technology or disabled us
 - All raw responses, extracted code, raw tool outputs and analysis scripts are published in the repository.
 - The paper includes a Declaration of Generative AI use describing that the study design, code, analysis and draft text were produced with Claude and checked by the student.
 
+## 8. Exploratory extension (defined after the main results, before running it)
+
+**Why.** The pre-registered measures reached a ceiling: 36/36 components had zero axe violations and 35/36 scored 4/4 on the keyboard checks, so H1 could not be tested. To ask whether the instruments were simply too coarse, three stricter checks per component were defined from the WAI-ARIA APG and WCAG 2.2. They were written and committed **after** seeing the main results but **before** running them on the study data. They are reported as exploratory and all results are reported.
+
+Score = number passed (0–3), executed in Chromium via Playwright (`scripts/run-extended.mjs`).
+
+| Component | Extended checks |
+|---|---|
+| login-form | E1 email and password inputs carry `autocomplete` (email/username, current-password) — WCAG 1.3.5 · E2 after an empty submit, focus moves to the first invalid field or an error summary · E3 inputs are marked required (`required` or `aria-required="true"`) |
+| modal | E1 dialog is modal for assistive technology (`aria-modal="true"` or native modal `<dialog>`) · E2 Shift+Tab on the first focusable element wraps to the last · E3 content outside the dialog is hidden or inert while open (`aria-hidden`/`inert` on outside content, or native modal `<dialog>`) |
+| dropdown-menu | E1 menu uses `role="menu"` with `role="menuitem"` items (APG menu button) · E2 Home/End move focus to the first/last item · E3 trigger exposes `aria-expanded` "true" when open and "false" when closed |
+| tabs | E1 Home/End move focus to the first/last tab · E2 roving tabindex: exactly one tab is in the Tab sequence · E3 every tab's `aria-controls` points to an existing `role="tabpanel"` |
+| accordion | E1 every header control has `aria-controls` pointing to an existing element (native `<details>` passes) · E2 header controls are inside headings (APG) · E3 collapsed state is exposed as `aria-expanded="false"` (native `<details>` passes) |
+| data-table | E1 table has an accessible name (`<caption>`, `aria-label` or `aria-labelledby`) · E2 sort controls are native `<button>`s inside header cells · E3 after sorting, exactly one header has `aria-sort` ascending/descending |
+
+Analysis: Wilcoxon signed-rank (B − A) on the extended score; Friedman across the three models. No correction for multiple comparisons is applied to exploratory tests; they are hypothesis-generating only.
+
 ## Deviations and clarifications
 
 All items below were decided **before any component was generated** (29 Nov 2026), while building and validating the test harness.
