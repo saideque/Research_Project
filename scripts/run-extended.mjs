@@ -98,9 +98,8 @@ const checks = {
           return s.display === 'none' || s.visibility === 'hidden';
         };
         const meaningful = outside.filter((el) => el.innerText.trim().length > 0 || el.querySelector('button, a, input'));
+        // As defined in PROTOCOL 8: aria-hidden / inert on outside content (aria-modal is checked separately in E1).
         E3 = meaningful.length === 0 || meaningful.every(hidden);
-        // aria-modal alone is accepted by the APG as the modern way to hide outside content
-        if (!E3 && d.getAttribute('aria-modal') === 'true' && meaningful.every((el) => !el.querySelector('button, a, input, [tabindex]') || hidden(el))) E3 = true;
       }
       const container = d ?? null;
       const focusables = container ? [...container.querySelectorAll('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])')].filter((e) => e.getBoundingClientRect().width > 0) : [];
