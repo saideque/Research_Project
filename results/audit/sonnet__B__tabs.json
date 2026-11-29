@@ -1,0 +1,34 @@
+{
+  "id": "sonnet__B__tabs",
+  "model": "sonnet",
+  "condition": "B",
+  "component": "tabs",
+  "auditedAt": "2026-11-29T01:50:11.127Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [
+    "color-contrast"
+  ],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

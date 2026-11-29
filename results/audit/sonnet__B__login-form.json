@@ -1,0 +1,32 @@
+{
+  "id": "sonnet__B__login-form",
+  "model": "sonnet",
+  "condition": "B",
+  "component": "login-form",
+  "auditedAt": "2026-11-29T01:50:01.841Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "L1": true,
+      "L2": true,
+      "L3": true,
+      "L4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

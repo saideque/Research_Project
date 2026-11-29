@@ -1,0 +1,458 @@
+[
+  {
+    "id": "haiku__A__login-form",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__login-form.md",
+    "rawBytes": 7096,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__A__modal",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__modal.md",
+    "rawBytes": 5715,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__A__dropdown-menu",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__dropdown-menu.md",
+    "rawBytes": 7741,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__A__tabs",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__tabs.md",
+    "rawBytes": 7827,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__A__accordion",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__accordion.md",
+    "rawBytes": 3853,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__A__data-table",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__A__data-table.md",
+    "rawBytes": 5146,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__login-form",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__login-form.md",
+    "rawBytes": 9617,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__modal",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__modal.md",
+    "rawBytes": 5785,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__dropdown-menu",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__dropdown-menu.md",
+    "rawBytes": 8315,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__tabs",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__tabs.md",
+    "rawBytes": 6383,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__accordion",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__accordion.md",
+    "rawBytes": 5142,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "haiku__B__data-table",
+    "requestedModel": "claude-haiku-5-5",
+    "selfReportedModel": "claude-haiku-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/haiku__B__data-table.md",
+    "rawBytes": 6343,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__login-form",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__login-form.md",
+    "rawBytes": 10832,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__modal",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__modal.md",
+    "rawBytes": 6831,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__dropdown-menu",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__dropdown-menu.md",
+    "rawBytes": 10340,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__tabs",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__tabs.md",
+    "rawBytes": 8255,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__accordion",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__accordion.md",
+    "rawBytes": 4260,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__A__data-table",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__A__data-table.md",
+    "rawBytes": 7650,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__login-form",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__login-form.md",
+    "rawBytes": 17289,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__modal",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__modal.md",
+    "rawBytes": 7929,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__dropdown-menu",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__dropdown-menu.md",
+    "rawBytes": 13294,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__tabs",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__tabs.md",
+    "rawBytes": 14721,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__accordion",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__accordion.md",
+    "rawBytes": 6002,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "sonnet__B__data-table",
+    "requestedModel": "claude-sonnet-5-5",
+    "selfReportedModel": "claude-sonnet-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/sonnet__B__data-table.md",
+    "rawBytes": 8436,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__login-form",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__login-form.md",
+    "rawBytes": 18803,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__modal",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__modal.md",
+    "rawBytes": 8667,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__dropdown-menu",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__dropdown-menu.md",
+    "rawBytes": 10423,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__tabs",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__tabs.md",
+    "rawBytes": 15503,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__accordion",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__accordion.md",
+    "rawBytes": 5853,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__A__data-table",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__A__data-table.md",
+    "rawBytes": 7886,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__login-form",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__login-form.md",
+    "rawBytes": 22324,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__modal",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__modal.md",
+    "rawBytes": 13588,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__dropdown-menu",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__dropdown-menu.md",
+    "rawBytes": 18934,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__tabs",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__tabs.md",
+    "rawBytes": 18600,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__accordion",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__accordion.md",
+    "rawBytes": 8165,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "opus__B__data-table",
+    "requestedModel": "claude-opus-5-5",
+    "selfReportedModel": "claude-opus-5-5",
+    "status": "generated",
+    "attempts": 1,
+    "rawFile": "data/raw/opus__B__data-table.md",
+    "rawBytes": 9157,
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__login-form",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__modal",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__dropdown-menu",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__tabs",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__accordion",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__A__data-table",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__login-form",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__modal",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__dropdown-menu",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__tabs",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__accordion",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "fable__B__data-table",
+    "requestedModel": "claude-fable-5-2",
+    "status": "excluded: model unavailable",
+    "attempts": 1,
+    "error": "API error HTTP 429: \"Fable 5.2 requires usage credits.\" No response produced.",
+    "date": "2026-11-29"
+  }
+]

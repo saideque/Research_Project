@@ -1,0 +1,32 @@
+{
+  "id": "opus__B__accordion",
+  "model": "opus",
+  "condition": "B",
+  "component": "accordion",
+  "auditedAt": "2026-11-29T01:48:55.152Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "A1": true,
+      "A2": true,
+      "A3": true,
+      "A4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

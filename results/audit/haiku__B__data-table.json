@@ -1,0 +1,34 @@
+{
+  "id": "haiku__B__data-table",
+  "model": "haiku",
+  "condition": "B",
+  "component": "data-table",
+  "auditedAt": "2026-11-29T01:48:06.899Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [
+    "color-contrast"
+  ],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "S1": true,
+      "S2": true,
+      "S4": true,
+      "S3": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

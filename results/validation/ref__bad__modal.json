@@ -3,7 +3,7 @@
   "model": "ref",
   "condition": "bad",
   "component": "modal",
-  "auditedAt": "2026-11-29T01:35:42.664Z",
+  "auditedAt": "2026-11-29T01:45:06.785Z",
   "render": {
     "status": "ok",
     "error": null,
@@ -20,7 +20,7 @@
         "help": "Elements must meet minimum color contrast ratio thresholds",
         "nodes": 1,
         "targets": [
-          "div > div"
+          "#root > div > div"
         ]
       }
     ],

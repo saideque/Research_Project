@@ -1,0 +1,81 @@
+{
+  "id": "sonnet__B__login-form",
+  "model": "sonnet",
+  "condition": "B",
+  "component": "login-form",
+  "auditedAt": "2026-11-29T01:43:52.065Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "help": "Main landmark should not be contained in another landmark",
+        "nodes": 1,
+        "targets": [
+          ".lf-root"
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "help": "Document should not have more than one main landmark",
+        "nodes": 1,
+        "targets": [
+          "#root"
+        ]
+      }
+    ],
+    "s1": [
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "help": "Main landmark should not be contained in another landmark",
+        "nodes": 1,
+        "targets": [
+          ".lf-root"
+        ]
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "help": "Document should not have more than one main landmark",
+        "nodes": 1,
+        "targets": [
+          "#root"
+        ]
+      }
+    ],
+    "rules": [
+      {
+        "id": "landmark-main-is-top-level",
+        "impact": "moderate",
+        "help": "Main landmark should not be contained in another landmark",
+        "nodes": 1
+      },
+      {
+        "id": "landmark-no-duplicate-main",
+        "impact": "moderate",
+        "help": "Document should not have more than one main landmark",
+        "nodes": 1
+      }
+    ]
+  },
+  "keyboard": {
+    "checks": {
+      "L1": true,
+      "L2": true,
+      "L3": true,
+      "L4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

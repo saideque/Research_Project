@@ -1,0 +1,381 @@
+{
+  "generatedAt": "2026-11-29T01:51:07.530Z",
+  "totals": {
+    "generated": 36,
+    "rendered": 36,
+    "renderFailures": [],
+    "zeroViolations": 36,
+    "keyboardPerfect": 35,
+    "fullyClean": 35,
+    "axeVersion": "4.10.3"
+  },
+  "byCondition": {
+    "A": {
+      "n": 18,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 18,
+      "keyboardMean": 3.94,
+      "keyboardPerfect": 17,
+      "eslintMean": 0.39,
+      "incompleteMean": 0.33,
+      "locMean": 309
+    },
+    "B": {
+      "n": 18,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 18,
+      "keyboardMean": 4,
+      "keyboardPerfect": 18,
+      "eslintMean": 0.5,
+      "incompleteMean": 0.33,
+      "locMean": 380
+    }
+  },
+  "byModel": {
+    "Haiku 5.5": {
+      "n": 12,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 12,
+      "keyboardMean": 3.92,
+      "keyboardPerfect": 11,
+      "eslintMean": 0.42,
+      "incompleteMean": 0.5,
+      "locMean": 228
+    },
+    "Opus 5.5": {
+      "n": 12,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 12,
+      "keyboardMean": 4,
+      "keyboardPerfect": 12,
+      "eslintMean": 0.42,
+      "incompleteMean": 0.17,
+      "locMean": 476
+    },
+    "Sonnet 5.5": {
+      "n": 12,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 12,
+      "keyboardMean": 4,
+      "keyboardPerfect": 12,
+      "eslintMean": 0.5,
+      "incompleteMean": 0.33,
+      "locMean": 329
+    }
+  },
+  "byModelCondition": {
+    "Haiku 5.5 / A": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 3.83,
+      "keyboardPerfect": 5,
+      "eslintMean": 0.5,
+      "incompleteMean": 0.5,
+      "locMean": 216
+    },
+    "Haiku 5.5 / B": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.33,
+      "incompleteMean": 0.5,
+      "locMean": 240
+    },
+    "Opus 5.5 / A": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.33,
+      "incompleteMean": 0.17,
+      "locMean": 424
+    },
+    "Opus 5.5 / B": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.5,
+      "incompleteMean": 0.17,
+      "locMean": 529
+    },
+    "Sonnet 5.5 / A": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.33,
+      "incompleteMean": 0.33,
+      "locMean": 288
+    },
+    "Sonnet 5.5 / B": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.67,
+      "incompleteMean": 0.33,
+      "locMean": 370
+    }
+  },
+  "byComponent": {
+    "accordion": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0,
+      "incompleteMean": 0,
+      "locMean": 216
+    },
+    "data-table": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.67,
+      "incompleteMean": 0.5,
+      "locMean": 255
+    },
+    "dropdown-menu": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.17,
+      "incompleteMean": 1.33,
+      "locMean": 419
+    },
+    "login-form": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 3.83,
+      "keyboardPerfect": 5,
+      "eslintMean": 0,
+      "incompleteMean": 0,
+      "locMean": 495
+    },
+    "modal": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 1.17,
+      "incompleteMean": 0,
+      "locMean": 283
+    },
+    "tabs": {
+      "n": 6,
+      "axeRulesMean": 0,
+      "axeRulesSD": 0,
+      "zeroViolations": 6,
+      "keyboardMean": 4,
+      "keyboardPerfect": 6,
+      "eslintMean": 0.67,
+      "incompleteMean": 0.17,
+      "locMean": 400
+    }
+  },
+  "tests": {
+    "H1_axeRules": {
+      "field": "axeRules",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 0,
+      "bLower": 0,
+      "bHigher": 0,
+      "tied": 18,
+      "medianDiff": 0,
+      "W": null,
+      "p": null,
+      "note": "all pairs tied; test not computable",
+      "meanA": 0,
+      "meanB": 0
+    },
+    "H1_sensitivity_noTargetSize": {
+      "field": "axeRulesNoTarget",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 0,
+      "bLower": 0,
+      "bHigher": 0,
+      "tied": 18,
+      "medianDiff": 0,
+      "W": null,
+      "p": null,
+      "note": "all pairs tied; test not computable",
+      "meanA": 0,
+      "meanB": 0
+    },
+    "H1_axeNodes": {
+      "field": "axeNodes",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 0,
+      "bLower": 0,
+      "bHigher": 0,
+      "tied": 18,
+      "medianDiff": 0,
+      "W": null,
+      "p": null,
+      "note": "all pairs tied; test not computable",
+      "meanA": 0,
+      "meanB": 0
+    },
+    "H2_keyboard": {
+      "field": "keyboard",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 1,
+      "bLower": 0,
+      "bHigher": 1,
+      "tied": 17,
+      "medianDiff": 0,
+      "W": 1,
+      "p": 1,
+      "note": "exact",
+      "meanA": 3.94,
+      "meanB": 4
+    },
+    "explore_eslint": {
+      "field": "eslint",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 9,
+      "bLower": 4,
+      "bHigher": 5,
+      "tied": 9,
+      "medianDiff": 0,
+      "W": 27,
+      "p": 0.7813,
+      "note": "exact",
+      "meanA": 0.39,
+      "meanB": 0.5
+    },
+    "explore_incomplete": {
+      "field": "incomplete",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 2,
+      "bLower": 1,
+      "bHigher": 1,
+      "tied": 16,
+      "medianDiff": 0,
+      "W": 1.5,
+      "p": 1,
+      "note": "exact",
+      "meanA": 0.33,
+      "meanB": 0.33
+    },
+    "explore_linesOfCode": {
+      "field": "linesOfCode",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 18,
+      "bLower": 3,
+      "bHigher": 15,
+      "tied": 0,
+      "medianDiff": 51,
+      "W": 155.5,
+      "p": 0.0011,
+      "note": "exact",
+      "meanA": 309.22,
+      "meanB": 379.94
+    },
+    "explore_ariaAttributes": {
+      "field": "ariaAttributes",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 15,
+      "bLower": 5,
+      "bHigher": 10,
+      "tied": 3,
+      "medianDiff": 1,
+      "W": 95.5,
+      "p": 0.0439,
+      "note": "exact",
+      "meanA": 6.56,
+      "meanB": 8.11
+    },
+    "H3_friedman_axeRules": {
+      "blocks": 12,
+      "k": 3,
+      "chi2": null,
+      "df": 2,
+      "p": null,
+      "rankSums": [
+        24,
+        24,
+        24
+      ],
+      "note": "all blocks fully tied; test not computable"
+    }
+  },
+  "ruleFrequency": {},
+  "keyboardFailureFrequency": {
+    "L3": 1
+  },
+  "eslintRuleFrequency": {
+    "jsx-a11y/no-static-element-interactions": 4,
+    "jsx-a11y/no-noninteractive-element-interactions": 3,
+    "jsx-a11y/interactive-supports-focus": 2,
+    "jsx-a11y/no-noninteractive-tabindex": 6,
+    "jsx-a11y/click-events-have-key-events": 1
+  },
+  "incompleteFrequency": {
+    "color-contrast": 6,
+    "aria-valid-attr-value": 6
+  },
+  "headline": [
+    {
+      "label": "Сгенерировано / отрендерилось",
+      "value": "36 / 36"
+    },
+    {
+      "label": "Без нарушений axe",
+      "value": "36 из 36"
+    },
+    {
+      "label": "Клавиатура 4/4",
+      "value": "35 из 36"
+    },
+    {
+      "label": "A против B (правила axe)",
+      "value": "все пары равны",
+      "note": "из 18 пар: B меньше 0, B больше 0, равны 18"
+    },
+    {
+      "label": "Длина кода B против A",
+      "value": "+23%",
+      "note": "B длиннее в 15 из 18 пар, p = 0.0011"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "haiku__B__tabs",
+  "model": "haiku",
+  "condition": "B",
+  "component": "tabs",
+  "auditedAt": "2026-11-29T01:48:24.148Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

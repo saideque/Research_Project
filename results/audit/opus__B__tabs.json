@@ -1,0 +1,32 @@
+{
+  "id": "opus__B__tabs",
+  "model": "opus",
+  "condition": "B",
+  "component": "tabs",
+  "auditedAt": "2026-11-29T01:49:17.595Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "T4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

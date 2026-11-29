@@ -1,0 +1,30 @@
+{
+  "id": "haiku__A__dropdown-menu",
+  "model": "haiku",
+  "condition": "A",
+  "component": "dropdown-menu",
+  "auditedAt": "2026-11-29T01:42:25.450Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "D1": true,
+      "D2": true,
+      "D3": true,
+      "D4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

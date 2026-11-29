@@ -1,0 +1,34 @@
+{
+  "id": "sonnet__A__dropdown-menu",
+  "model": "sonnet",
+  "condition": "A",
+  "component": "dropdown-menu",
+  "auditedAt": "2026-11-29T01:49:31.479Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [
+    "aria-valid-attr-value"
+  ],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "D1": true,
+      "D2": true,
+      "D3": true,
+      "D4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

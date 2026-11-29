@@ -1,0 +1,30 @@
+{
+  "id": "haiku__B__data-table",
+  "model": "haiku",
+  "condition": "B",
+  "component": "data-table",
+  "auditedAt": "2026-11-29T01:42:47.789Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "S1": true,
+      "S2": true,
+      "S4": true,
+      "S3": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

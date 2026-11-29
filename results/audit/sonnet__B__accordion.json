@@ -1,0 +1,32 @@
+{
+  "id": "sonnet__B__accordion",
+  "model": "sonnet",
+  "condition": "B",
+  "component": "accordion",
+  "auditedAt": "2026-11-29T01:49:48.407Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "A1": true,
+      "A2": true,
+      "A3": true,
+      "A4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

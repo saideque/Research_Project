@@ -58,8 +58,13 @@ async function openPage(context, id) {
   return { page, status, consoleErrors };
 }
 
+let lastIncomplete = [];
+let axeVersion = null;
 async function runAxe(page) {
   const r = await new AxeBuilder({ page }).withTags(AXE_TAGS).disableRules(HOST_PAGE_RULES).analyze();
+  axeVersion = r.testEngine?.version ?? axeVersion;
+  // Exploratory (not pre-registered): checks axe could not decide automatically ("needs review").
+  lastIncomplete = r.incomplete.map((v) => ({ id: v.id, impact: v.impact, nodes: v.nodes.length }));
   return r.violations.map((v) => ({
     id: v.id,
     impact: v.impact,
@@ -429,10 +434,18 @@ const keyboard = {
     r.S1 = !!hdr;
     const bodyText = () => page.evaluate(() => (document.querySelector('tbody') ?? document.body).innerText);
     if (hdr) {
+      // Up to two presses: if the sample data is already in ascending order for this column,
+      // the first press (ascending) leaves the order unchanged and only the second (descending) changes it.
       const before = await bodyText();
       await page.keyboard.press('Enter');
       await sleep(300);
-      r.S2 = (await bodyText()) !== before;
+      let changed = (await bodyText()) !== before;
+      if (!changed) {
+        await page.keyboard.press('Enter');
+        await sleep(300);
+        changed = (await bodyText()) !== before;
+      }
+      r.S2 = changed;
     } else r.S2 = false;
     await page.close();
 
@@ -466,9 +479,13 @@ for (const id of ids) {
       await page.close();
     } else {
       const s0 = await runAxe(page);
+      const inc0 = lastIncomplete;
       const interacted = await interactions[component](page);
       const s1 = await runAxe(page);
+      const inc1 = lastIncomplete;
       await page.close();
+      out.axeVersion = axeVersion;
+      out.incomplete = [...new Set([...inc0, ...inc1].map((v) => v.id))];
       const merged = new Map();
       for (const v of [...s0, ...s1]) {
         const prev = merged.get(v.id);

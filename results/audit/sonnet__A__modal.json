@@ -1,0 +1,32 @@
+{
+  "id": "sonnet__A__modal",
+  "model": "sonnet",
+  "condition": "A",
+  "component": "modal",
+  "auditedAt": "2026-11-29T01:49:40.188Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "M1": true,
+      "M2": true,
+      "M3": true,
+      "M4": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}

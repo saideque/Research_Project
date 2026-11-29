@@ -1,0 +1,32 @@
+{
+  "id": "haiku__A__login-form",
+  "model": "haiku",
+  "condition": "A",
+  "component": "login-form",
+  "auditedAt": "2026-11-29T01:47:48.279Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "L1": true,
+      "L2": true,
+      "L3": false,
+      "L4": true
+    },
+    "score": 3
+  },
+  "consoleErrors": []
+}

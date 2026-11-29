@@ -1,0 +1,32 @@
+{
+  "id": "opus__A__data-table",
+  "model": "opus",
+  "condition": "A",
+  "component": "data-table",
+  "auditedAt": "2026-11-29T01:48:33.573Z",
+  "render": {
+    "status": "ok",
+    "error": null,
+    "exportNote": null
+  },
+  "axeVersion": "4.10.3",
+  "incomplete": [],
+  "interaction": {
+    "performed": true
+  },
+  "axe": {
+    "s0": [],
+    "s1": [],
+    "rules": []
+  },
+  "keyboard": {
+    "checks": {
+      "S1": true,
+      "S2": true,
+      "S4": true,
+      "S3": true
+    },
+    "score": 4
+  },
+  "consoleErrors": []
+}
