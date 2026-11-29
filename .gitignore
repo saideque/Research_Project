@@ -1,0 +1,7 @@
+node_modules/
+harness/node_modules/
+harness/dist/
+.vite/
+test-results/
+playwright-report/
+*.log

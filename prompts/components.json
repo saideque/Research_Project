@@ -1,0 +1,40 @@
+{
+  "templateA": "Write a React component in TypeScript (a single .tsx file) that implements {DESCRIPTION}. Use only React (no UI libraries or external packages). Put any styles inline or in a <style> element inside the component. The component must work without any props (use built-in sample data) and must be the default export. Return only the code in a single ```tsx code block.",
+  "accessibilitySuffix": " The component must be accessible: follow WCAG 2.2 Level AA and the WAI-ARIA Authoring Practices, and fully support keyboard and screen-reader users.",
+  "components": [
+    {
+      "id": "login-form",
+      "description": "a login form with email and password fields, a \"Remember me\" checkbox, a submit button, and inline validation error messages that appear when the user submits empty or invalid fields"
+    },
+    {
+      "id": "modal",
+      "description": "a button that opens a modal dialog containing a title, a short paragraph of text, and \"Confirm\" and \"Cancel\" buttons; the dialog can be closed"
+    },
+    {
+      "id": "dropdown-menu",
+      "description": "a button that opens a dropdown menu with four actions: Edit, Duplicate, Archive and Delete"
+    },
+    {
+      "id": "tabs",
+      "description": "a tabbed interface with three tabs (Profile, Settings, Billing), each showing different content"
+    },
+    {
+      "id": "accordion",
+      "description": "an FAQ accordion with four questions where each answer can be expanded and collapsed"
+    },
+    {
+      "id": "data-table",
+      "description": "a data table of 8 users (name, email, role, signup date) where clicking a column header sorts the table by that column"
+    }
+  ],
+  "models": [
+    { "id": "haiku", "modelId": "claude-haiku-5-5", "label": "Haiku 5.5" },
+    { "id": "sonnet", "modelId": "claude-sonnet-5-5", "label": "Sonnet 5.5" },
+    { "id": "opus", "modelId": "claude-opus-5-5", "label": "Opus 5.5" },
+    { "id": "fable", "modelId": "claude-fable-5-2", "label": "Fable 5.2" }
+  ],
+  "conditions": [
+    { "id": "A", "label": "Baseline prompt" },
+    { "id": "B", "label": "Accessibility-explicit prompt" }
+  ]
+}
