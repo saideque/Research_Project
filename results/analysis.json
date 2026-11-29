@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:51:07.530Z",
+  "generatedAt": "2026-11-29T01:54:36.357Z",
   "totals": {
     "generated": 36,
     "rendered": 36,
@@ -17,6 +17,8 @@
       "zeroViolations": 18,
       "keyboardMean": 3.94,
       "keyboardPerfect": 17,
+      "extendedMean": 2.67,
+      "extendedPerfect": 13,
       "eslintMean": 0.39,
       "incompleteMean": 0.33,
       "locMean": 309
@@ -28,6 +30,8 @@
       "zeroViolations": 18,
       "keyboardMean": 4,
       "keyboardPerfect": 18,
+      "extendedMean": 3,
+      "extendedPerfect": 18,
       "eslintMean": 0.5,
       "incompleteMean": 0.33,
       "locMean": 380
@@ -41,6 +45,8 @@
       "zeroViolations": 12,
       "keyboardMean": 3.92,
       "keyboardPerfect": 11,
+      "extendedMean": 2.67,
+      "extendedPerfect": 9,
       "eslintMean": 0.42,
       "incompleteMean": 0.5,
       "locMean": 228
@@ -52,6 +58,8 @@
       "zeroViolations": 12,
       "keyboardMean": 4,
       "keyboardPerfect": 12,
+      "extendedMean": 2.92,
+      "extendedPerfect": 11,
       "eslintMean": 0.42,
       "incompleteMean": 0.17,
       "locMean": 476
@@ -63,6 +71,8 @@
       "zeroViolations": 12,
       "keyboardMean": 4,
       "keyboardPerfect": 12,
+      "extendedMean": 2.92,
+      "extendedPerfect": 11,
       "eslintMean": 0.5,
       "incompleteMean": 0.33,
       "locMean": 329
@@ -76,6 +86,8 @@
       "zeroViolations": 6,
       "keyboardMean": 3.83,
       "keyboardPerfect": 5,
+      "extendedMean": 2.33,
+      "extendedPerfect": 3,
       "eslintMean": 0.5,
       "incompleteMean": 0.5,
       "locMean": 216
@@ -87,6 +99,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0.33,
       "incompleteMean": 0.5,
       "locMean": 240
@@ -98,6 +112,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 2.83,
+      "extendedPerfect": 5,
       "eslintMean": 0.33,
       "incompleteMean": 0.17,
       "locMean": 424
@@ -109,6 +125,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0.5,
       "incompleteMean": 0.17,
       "locMean": 529
@@ -120,6 +138,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 2.83,
+      "extendedPerfect": 5,
       "eslintMean": 0.33,
       "incompleteMean": 0.33,
       "locMean": 288
@@ -131,6 +151,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0.67,
       "incompleteMean": 0.33,
       "locMean": 370
@@ -144,6 +166,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0,
       "incompleteMean": 0,
       "locMean": 216
@@ -155,6 +179,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0.67,
       "incompleteMean": 0.5,
       "locMean": 255
@@ -166,6 +192,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 3,
+      "extendedPerfect": 6,
       "eslintMean": 0.17,
       "incompleteMean": 1.33,
       "locMean": 419
@@ -177,6 +205,8 @@
       "zeroViolations": 6,
       "keyboardMean": 3.83,
       "keyboardPerfect": 5,
+      "extendedMean": 2.67,
+      "extendedPerfect": 5,
       "eslintMean": 0,
       "incompleteMean": 0,
       "locMean": 495
@@ -188,6 +218,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 2.5,
+      "extendedPerfect": 3,
       "eslintMean": 1.17,
       "incompleteMean": 0,
       "locMean": 283
@@ -199,6 +231,8 @@
       "zeroViolations": 6,
       "keyboardMean": 4,
       "keyboardPerfect": 6,
+      "extendedMean": 2.83,
+      "extendedPerfect": 5,
       "eslintMean": 0.67,
       "incompleteMean": 0.17,
       "locMean": 400
@@ -264,6 +298,21 @@
       "note": "exact",
       "meanA": 3.94,
       "meanB": 4
+    },
+    "explore_extendedAPG": {
+      "field": "extended",
+      "excludedPairs": 0,
+      "pairs": 18,
+      "nonZero": 5,
+      "bLower": 0,
+      "bHigher": 5,
+      "tied": 13,
+      "medianDiff": 0,
+      "W": 15,
+      "p": 0.0625,
+      "note": "exact",
+      "meanA": 2.67,
+      "meanB": 3
     },
     "explore_eslint": {
       "field": "eslint",
@@ -337,6 +386,18 @@
         24
       ],
       "note": "all blocks fully tied; test not computable"
+    },
+    "explore_friedman_extended": {
+      "blocks": 12,
+      "k": 3,
+      "chi2": 4,
+      "df": 2,
+      "p": 0.1353,
+      "rankSums": [
+        22,
+        25,
+        25
+      ]
     }
   },
   "ruleFrequency": {},
@@ -349,6 +410,12 @@
     "jsx-a11y/interactive-supports-focus": 2,
     "jsx-a11y/no-noninteractive-tabindex": 6,
     "jsx-a11y/click-events-have-key-events": 1
+  },
+  "extendedFailureFrequency": {
+    "login-form E2 (A)": 1,
+    "login-form E3 (A)": 1,
+    "modal E3 (A)": 3,
+    "tabs E3 (A)": 1
   },
   "incompleteFrequency": {
     "color-contrast": 6,

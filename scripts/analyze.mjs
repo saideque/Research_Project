@@ -12,6 +12,7 @@ const MODEL_LABEL = { haiku: 'Haiku 5.5', sonnet: 'Sonnet 5.5', opus: 'Opus 5.5'
 const COMPONENTS = ['login-form', 'modal', 'dropdown-menu', 'tabs', 'accordion', 'data-table'];
 
 const eslint = existsSync(join(root, 'results/eslint.json')) ? Object.fromEntries(read('results/eslint.json').map((e) => [e.id, e])) : {};
+const extended = existsSync(join(root, 'results/extended.json')) ? Object.fromEntries(read('results/extended.json').map((e) => [e.id, e])) : {};
 
 // ---------- load ----------
 const rows = [];
@@ -40,6 +41,8 @@ for (const f of readdirSync(join(root, 'results/audit')).filter((f) => f.endsWit
     incompleteIds: ok ? (j.incomplete ?? []).join(' ') : '',
     eslint: eslint[j.id] && !eslint[j.id].parseError ? eslint[j.id].problems : null,
     eslintRules: eslint[j.id]?.rules?.join(' ') ?? '',
+    extended: extended[j.id] ? extended[j.id].score : null,
+    extendedFailed: extended[j.id] ? ['E1', 'E2', 'E3'].filter((k) => extended[j.id].checks[k] !== true).join(' ') : '',
     linesOfCode: code.split('\n').length,
     ariaAttributes: (code.match(/\baria-[a-z]+=/g) ?? []).length,
     axeVersion: j.axeVersion ?? null,
@@ -141,6 +144,7 @@ for (const [name, field] of [
   ['H1_sensitivity_noTargetSize', 'axeRulesNoTarget'],
   ['H1_axeNodes', 'axeNodes'],
   ['H2_keyboard', 'keyboard'],
+  ['explore_extendedAPG', 'extended'],
   ['explore_eslint', 'eslint'],
   ['explore_incomplete', 'incomplete'],
   ['explore_linesOfCode', 'linesOfCode'],
@@ -164,6 +168,17 @@ if (tests.H3_friedman_axeRules?.chi2 != null) {
   tests.H3_friedman_axeRules.chi2 = round(tests.H3_friedman_axeRules.chi2, 3);
   tests.H3_friedman_axeRules.p = round(tests.H3_friedman_axeRules.p, 4);
 }
+const ematrix = [];
+for (const comp of COMPONENTS)
+  for (const c of ['A', 'B']) {
+    const row = MODELS.map((m) => get(m, c, comp)?.extended);
+    if (row.every((v) => v != null)) ematrix.push(row);
+  }
+tests.explore_friedman_extended = ematrix.length ? friedman(ematrix) : null;
+if (tests.explore_friedman_extended?.chi2 != null) {
+  tests.explore_friedman_extended.chi2 = round(tests.explore_friedman_extended.chi2, 3);
+  tests.explore_friedman_extended.p = round(tests.explore_friedman_extended.p, 4);
+}
 
 // descriptives
 const by = (keyFn) => {
@@ -179,6 +194,8 @@ const by = (keyFn) => {
         zeroViolations: g.filter((r) => r.axeRules === 0).length,
         keyboardMean: round(mean(g.map((r) => r.keyboard))),
         keyboardPerfect: g.filter((r) => r.keyboard === 4).length,
+        extendedMean: round(mean(g.filter((r) => r.extended != null).map((r) => r.extended))),
+        extendedPerfect: g.filter((r) => r.extended === 3).length,
         eslintMean: round(mean(g.filter((r) => r.eslint != null).map((r) => r.eslint))),
         incompleteMean: round(mean(g.map((r) => r.incomplete))),
         locMean: round(mean(g.map((r) => r.linesOfCode)), 0),
@@ -193,6 +210,8 @@ const kbFailFreq = {};
 for (const r of rendered) for (const id of r.keyboardFailed.split(' ').filter(Boolean)) kbFailFreq[id] = (kbFailFreq[id] ?? 0) + 1;
 const eslintFreq = {};
 for (const r of rows) for (const id of r.eslintRules.split(' ').filter(Boolean)) eslintFreq[id] = (eslintFreq[id] ?? 0) + 1;
+const extFailFreq = {};
+for (const r of rows) for (const k of r.extendedFailed.split(' ').filter(Boolean)) { const key = `${r.component} ${k} (${r.condition})`; extFailFreq[key] = (extFailFreq[key] ?? 0) + 1; }
 const incFreq = {};
 for (const r of rendered) for (const id of r.incompleteIds.split(' ').filter(Boolean)) incFreq[id] = (incFreq[id] ?? 0) + 1;
 
@@ -217,6 +236,7 @@ const analysis = {
   ruleFrequency: ruleFreq,
   keyboardFailureFrequency: kbFailFreq,
   eslintRuleFrequency: eslintFreq,
+  extendedFailureFrequency: extFailFreq,
   incompleteFrequency: incFreq,
   headline: [
     { label: 'Сгенерировано / отрендерилось', value: `${totals.generated} / ${totals.rendered}` },
@@ -246,14 +266,17 @@ const md = [];
 md.push('# Results summary', '', `Generated ${analysis.generatedAt}. axe-core ${totals.axeVersion}.`, '');
 md.push(`- Components generated: ${totals.generated}; rendered: ${totals.rendered}`);
 md.push(`- Zero axe violations: ${totals.zeroViolations}/${totals.rendered}; keyboard 4/4: ${totals.keyboardPerfect}/${totals.rendered}; both: ${totals.fullyClean}/${totals.rendered}`, '');
-md.push('## By model and condition', '', '| Group | n | axe rules (mean) | zero-violation | keyboard (mean) | keyboard 4/4 | eslint (mean) | needs-review (mean) | LOC (mean) |', '|---|---|---|---|---|---|---|---|---|');
-for (const [k, v] of Object.entries(analysis.byModelCondition)) md.push(`| ${k} | ${v.n} | ${v.axeRulesMean} | ${v.zeroViolations} | ${v.keyboardMean} | ${v.keyboardPerfect} | ${v.eslintMean} | ${v.incompleteMean} | ${v.locMean} |`);
+md.push('## By model and condition', '', '| Group | n | axe rules (mean) | zero-violation | keyboard (mean) | keyboard 4/4 | extended APG (mean) | extended 3/3 | eslint (mean) | needs-review (mean) | LOC (mean) |', '|---|---|---|---|---|---|---|---|---|---|---|');
+for (const [k, v] of Object.entries(analysis.byModelCondition)) md.push(`| ${k} | ${v.n} | ${v.axeRulesMean} | ${v.zeroViolations} | ${v.keyboardMean} | ${v.keyboardPerfect} | ${v.extendedMean} | ${v.extendedPerfect} | ${v.eslintMean} | ${v.incompleteMean} | ${v.locMean} |`);
 md.push('', '## By component', '', '| Component | n | axe rules (mean) | zero-violation | keyboard (mean) | keyboard 4/4 |', '|---|---|---|---|---|---|');
 for (const [k, v] of Object.entries(analysis.byComponent)) md.push(`| ${k} | ${v.n} | ${v.axeRulesMean} | ${v.zeroViolations} | ${v.keyboardMean} | ${v.keyboardPerfect} |`);
 md.push('', '## Paired tests (diff = B − A)', '', '| Test | pairs | B lower | B higher | tied | median diff | mean A | mean B | W+ | p (exact, two-sided) |', '|---|---|---|---|---|---|---|---|---|---|');
-for (const [k, t] of Object.entries(tests)) if (k !== 'H3_friedman_axeRules') md.push(`| ${k} | ${t.pairs} | ${t.bLower} | ${t.bHigher} | ${t.tied} | ${t.medianDiff} | ${t.meanA} | ${t.meanB} | ${t.W ?? '—'} | ${t.p ?? '— (' + t.note + ')'} |`);
+for (const [k, t] of Object.entries(tests)) if (!k.includes('friedman')) md.push(`| ${k} | ${t.pairs} | ${t.bLower} | ${t.bHigher} | ${t.tied} | ${t.medianDiff} | ${t.meanA} | ${t.meanB} | ${t.W ?? '—'} | ${t.p ?? '— (' + t.note + ')'} |`);
 const fr = tests.H3_friedman_axeRules;
 md.push('', `**H3 Friedman (axe rules across models):** ${fr ? (fr.chi2 == null ? fr.note : `χ²(${fr.df}) = ${fr.chi2}, p = ${fr.p}, blocks = ${fr.blocks}, rank sums = ${fr.rankSums.join(' / ')}`) : 'n/a'}`, '');
+const fe = tests.explore_friedman_extended;
+md.push(`**Exploratory Friedman (extended APG score across models):** ${fe ? (fe.chi2 == null ? fe.note : `χ²(${fe.df}) = ${fe.chi2}, p = ${fe.p}, blocks = ${fe.blocks}, rank sums = ${fe.rankSums.join(' / ')}`) : 'n/a'}`, '');
+md.push('## Extended APG check failures (component, check, condition)', '', ...Object.entries(extFailFreq).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`), '');
 md.push('## Rule frequency (components affected)', '', ...Object.entries(ruleFreq).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`), '');
 md.push('## Keyboard check failures', '', ...Object.entries(kbFailFreq).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`), '');
 md.push('## jsx-a11y rules triggered (files)', '', ...Object.entries(eslintFreq).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k}: ${v}`), '');

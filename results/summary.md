@@ -1,20 +1,20 @@
 # Results summary
 
-Generated 2026-11-29T01:51:07.530Z. axe-core 4.10.3.
+Generated 2026-11-29T01:54:36.357Z. axe-core 4.10.3.
 
 - Components generated: 36; rendered: 36
 - Zero axe violations: 36/36; keyboard 4/4: 35/36; both: 35/36
 
 ## By model and condition
 
-| Group | n | axe rules (mean) | zero-violation | keyboard (mean) | keyboard 4/4 | eslint (mean) | needs-review (mean) | LOC (mean) |
-|---|---|---|---|---|---|---|---|---|
-| Haiku 5.5 / A | 6 | 0 | 6 | 3.83 | 5 | 0.5 | 0.5 | 216 |
-| Haiku 5.5 / B | 6 | 0 | 6 | 4 | 6 | 0.33 | 0.5 | 240 |
-| Opus 5.5 / A | 6 | 0 | 6 | 4 | 6 | 0.33 | 0.17 | 424 |
-| Opus 5.5 / B | 6 | 0 | 6 | 4 | 6 | 0.5 | 0.17 | 529 |
-| Sonnet 5.5 / A | 6 | 0 | 6 | 4 | 6 | 0.33 | 0.33 | 288 |
-| Sonnet 5.5 / B | 6 | 0 | 6 | 4 | 6 | 0.67 | 0.33 | 370 |
+| Group | n | axe rules (mean) | zero-violation | keyboard (mean) | keyboard 4/4 | extended APG (mean) | extended 3/3 | eslint (mean) | needs-review (mean) | LOC (mean) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Haiku 5.5 / A | 6 | 0 | 6 | 3.83 | 5 | 2.33 | 3 | 0.5 | 0.5 | 216 |
+| Haiku 5.5 / B | 6 | 0 | 6 | 4 | 6 | 3 | 6 | 0.33 | 0.5 | 240 |
+| Opus 5.5 / A | 6 | 0 | 6 | 4 | 6 | 2.83 | 5 | 0.33 | 0.17 | 424 |
+| Opus 5.5 / B | 6 | 0 | 6 | 4 | 6 | 3 | 6 | 0.5 | 0.17 | 529 |
+| Sonnet 5.5 / A | 6 | 0 | 6 | 4 | 6 | 2.83 | 5 | 0.33 | 0.33 | 288 |
+| Sonnet 5.5 / B | 6 | 0 | 6 | 4 | 6 | 3 | 6 | 0.67 | 0.33 | 370 |
 
 ## By component
 
@@ -35,12 +35,22 @@ Generated 2026-11-29T01:51:07.530Z. axe-core 4.10.3.
 | H1_sensitivity_noTargetSize | 18 | 0 | 0 | 18 | 0 | 0 | 0 | — | — (all pairs tied; test not computable) |
 | H1_axeNodes | 18 | 0 | 0 | 18 | 0 | 0 | 0 | — | — (all pairs tied; test not computable) |
 | H2_keyboard | 18 | 0 | 1 | 17 | 0 | 3.94 | 4 | 1 | 1 |
+| explore_extendedAPG | 18 | 0 | 5 | 13 | 0 | 2.67 | 3 | 15 | 0.0625 |
 | explore_eslint | 18 | 4 | 5 | 9 | 0 | 0.39 | 0.5 | 27 | 0.7813 |
 | explore_incomplete | 18 | 1 | 1 | 16 | 0 | 0.33 | 0.33 | 1.5 | 1 |
 | explore_linesOfCode | 18 | 3 | 15 | 0 | 51 | 309.22 | 379.94 | 155.5 | 0.0011 |
 | explore_ariaAttributes | 18 | 5 | 10 | 3 | 1 | 6.56 | 8.11 | 95.5 | 0.0439 |
 
 **H3 Friedman (axe rules across models):** all blocks fully tied; test not computable
+
+**Exploratory Friedman (extended APG score across models):** χ²(2) = 4, p = 0.1353, blocks = 12, rank sums = 22 / 25 / 25
+
+## Extended APG check failures (component, check, condition)
+
+- modal E3 (A): 3
+- login-form E2 (A): 1
+- login-form E3 (A): 1
+- tabs E3 (A): 1
 
 ## Rule frequency (components affected)
 

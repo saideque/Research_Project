@@ -1,0 +1,362 @@
+[
+  {
+    "id": "haiku__A__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__A__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__A__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__A__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": false,
+      "E2": false
+    },
+    "score": 1
+  },
+  {
+    "id": "haiku__A__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": false
+    },
+    "score": 2
+  },
+  {
+    "id": "haiku__A__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": false
+    },
+    "score": 2
+  },
+  {
+    "id": "haiku__B__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__B__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__B__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__B__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": true,
+      "E2": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__B__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "haiku__B__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__A__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__A__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__A__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__A__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": true,
+      "E2": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__A__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": false
+    },
+    "score": 2
+  },
+  {
+    "id": "opus__A__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": true,
+      "E2": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "opus__B__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__A__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__A__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__A__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__A__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": true,
+      "E2": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__A__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": false
+    },
+    "score": 2
+  },
+  {
+    "id": "sonnet__A__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": true,
+      "E3": true,
+      "E2": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "sonnet__B__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  }
+]

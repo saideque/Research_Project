@@ -134,7 +134,8 @@ const checks = {
     // Home / End: move focus into the menu first (ArrowDown), then End -> last item, Home -> first item
     let E2 = false;
     const itemText = async () => (await activeText(page)).replace(/[^\w\s]/g, '').trim();
-    if (!ITEMS.some((t) => new RegExp(`^${t}$`, 'i').test(await itemText()))) await page.keyboard.press('ArrowDown');
+    const current = await itemText();
+    if (!ITEMS.some((t) => new RegExp(`^${t}$`, 'i').test(current))) await page.keyboard.press('ArrowDown');
     await sleep(80);
     await page.keyboard.press('End');
     await sleep(80);

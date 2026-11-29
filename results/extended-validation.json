@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ref__bad__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": false,
+      "E3": false,
+      "E2": false
+    },
+    "score": 0
+  },
+  {
+    "id": "ref__bad__modal",
+    "component": "modal",
+    "checks": {
+      "E1": false,
+      "E2": false,
+      "E3": false
+    },
+    "score": 0
+  },
+  {
+    "id": "ref__good__accordion",
+    "component": "accordion",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "ref__good__data-table",
+    "component": "data-table",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": true
+    },
+    "score": 3
+  },
+  {
+    "id": "ref__good__dropdown-menu",
+    "component": "dropdown-menu",
+    "checks": {
+      "E1": true,
+      "E2": false,
+      "E3": true
+    },
+    "score": 2
+  },
+  {
+    "id": "ref__good__login-form",
+    "component": "login-form",
+    "checks": {
+      "E1": false,
+      "E3": false,
+      "E2": false
+    },
+    "score": 0
+  },
+  {
+    "id": "ref__good__modal",
+    "component": "modal",
+    "checks": {
+      "E1": true,
+      "E2": true,
+      "E3": false
+    },
+    "score": 2
+  },
+  {
+    "id": "ref__good__tabs",
+    "component": "tabs",
+    "checks": {
+      "E1": false,
+      "E2": true,
+      "E3": true
+    },
+    "score": 2
+  }
+]
